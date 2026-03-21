@@ -4,7 +4,8 @@
 
 > [!IMPORTANT]
 >  -> konfiguracja tint2 zawiera zhardcodowane sciezki do skryptu i3mess.sh pod sekcja executor 1.  <-  
-  -> konfiguracja i3 zawiera zhardcodowane sciezki do tapety przy uzyciu feh.  <-
+  -> konfiguracja i3 zawiera zhardcodowane sciezki do tapety przy uzyciu feh.  <-  
+ -> przycisk kontoli zasilania wymaga https://github.com/jluttine/rofi-power-menu. <-
 
 > [!WARNING]
 czcionka: `Cozette`,  
