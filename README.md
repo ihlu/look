@@ -10,7 +10,8 @@
 > [!WARNING]
 czcionka: `Cozette`,  
 kompozytor: `picom-ftlabs`,  
-window manager: `i3`,  
+window manager: `i3`,
+drun, zasilanie: `rofi`,
 panele: `tint2`,  
 emulator konsoli: `urxvt`,  
 image viewer: `feh`,  
