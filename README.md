@@ -18,6 +18,9 @@ image viewer: `feh`,
 skrypt screenshotowy: `maim`, `clip`.
 
 > [!TIP]
+testowany na dystrybucji arch z serwerem graficznym x11  
+tutaj nie ma nic skomplikowanego wiec szanse na dzialanie pod odpowiednikami waylanda (sway, wofi, itd.) jest wysokie
+
 najwazniejsze skroty klawiszowe:  
 ```
 WIN+SHIFT+W - rekonfiguracja i3.  
