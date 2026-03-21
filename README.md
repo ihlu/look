@@ -1,4 +1,4 @@
-# pliki konfiguracyjne do i3, ftlabs picom, urxvt, tint2.  
+# pliki konfiguracyjne do i3, ftlabs picom, urxvt, tint2. (kiedys dodam rofi on god).
 > [!NOTE]
 > dwm dostepny na: https://github.com/ihlu/dwm
 
